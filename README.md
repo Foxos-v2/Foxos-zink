@@ -18,13 +18,11 @@ Upstream: https://gitlab.freedesktop.org/mesa/mesa
 
 ## 包结构
 
-以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。
+以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。表格中的 `<br>` 表示换行。
 
 | 适用版本 | 目录与文件 |
 | --- | --- |
-| 18, 19 | 根目录: `lib`, `lib32`  
-`lib`: `libGL.so.1`, `libglapi.so.0`  
-`lib32`: `libGL.so.1`, `libglapi.so.0` |
+| 18, 19 | `lib`: `libGL.so.1`, `libglapi.so.0`<br>`lib32`: `libGL.so.1`, `libglapi.so.0` |
 
 ## 上游与后续更新
 
