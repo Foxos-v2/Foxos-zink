@@ -11,6 +11,8 @@ Upstream: https://gitlab.freedesktop.org/mesa/mesa
 
 这些是预编译输出包，不含源码、补丁或构建脚本。上传后以 Release 资产保存，不进入 Git 文件树。
 
+目标环境：**FoxOS glibc 版**（不是 bionic）。
+
 | 文件 | 版本 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |
 | [zink-mesa-18.tar.gz](https://github.com/Foxos-v2/Foxos-zink/releases/download/zink-packages/zink-mesa-18.tar.gz) | 18 | 6,670,290 | `25ce741210808f80ea69abf9bbfc3d07125d0749475822ce11f26870191ff954` |
